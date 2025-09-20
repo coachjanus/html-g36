@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        html {
+            --testColor: black;
+        }
+
+        :root {
+        --linkColor : rgba(9, 89, 9, .7);
+        --navColor : hsl(0, 0%, 90%);
+        --textColor : hsl(0, 0%, 25%);
+        --muteColor : hsl(0, 0%, 95%);
+        --bgColor: hsl(0, 0%, 22%);
+        --accentColor : hsl(300, 50%, 50%);
+        }
+
+        .note {
+            color: deeppink;
+        }
+        .editor {
+            font-size: 2em;
+            color: blue;
+        }
+        .customColor {
+            color: var(--testColor);
+        }
+
+        nav a {
+            color:hsl(300, 50%, 50%);
+        }
+        
+        li:first-of-type + li > a{
+            color: red;
+        }
+
+        div ~ p {
+        color: red;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="test-page" class="app">
+        <aside>
+            <!-- navigation block -->
+             <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="test.html">Test</a></li>
+                </ul>
+            </nav>
+
+        </aside>
+        <main>
+            <!-- main block -->
+             <h1>Test page</h1>
+             <div class="note">
+                <span style="color: green;">Lorem ipsum dolor sit amet </span>consectetur adipisicing elit. <span class="customColor">Corporis</span> optio expedita iure molestias beatae explicabo labore rem? Eaque illum, quos eligendi, assumenda ducimus, ex <span class="customColor">Corporis</span> facilis incidunt repudiandae officiis iusto quis!
+
+             </div>
+             <div class="note editor">
+                <h1>Test class</h1>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ea sunt eligendi eum ex molestias asperiores <span class="customColor">Corporis</span>, vero temporibus in nihil eius accusamus, explicabo magnam tempore quae laborum nostrum beatae <span class="customColor">Corporis</span>? Fuga, cum?
+             </div>
+
+             <p>I'm sibling paragraph of div.</p>
+            <div>
+            <p>This is a paragraph inside a div.</p>
+            <p>This is another paragraph inside a div.</p>
+            </div>
+            <p>I'm sibling paragraph of div.</p>
+            <h6>I'm sibling heading of div.</h6>
+            <p>I'm sibling paragraph of div.</p
+
+        </main>
+        <footer>
+            <!-- footer block -->
+             <a href="about.html">About</a>
+        </footer>
+    </div>
+
+
+</body>
+</html>

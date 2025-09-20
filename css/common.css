@@ -1,0 +1,35 @@
+:root {
+        --linkColor : rgba(9, 89, 9, .7);
+        --navColor : hsl(0, 0%, 90%);
+        --textColor : hsl(0, 0%, 25%);
+        --muteColor : hsl(0, 0%, 95%);
+        --bgColor: hsl(0, 0%, 22%);
+        --accentColor : hsl(300, 50%, 50%);
+}
+
+h1, h2, h3 {
+    font-family: 'Arial', sans-serif;
+}
+
+.bg-cover {
+    background-color : antiquewhite ;
+    background-size : cover;
+}
+.bg-center {
+    background-position : center;
+}
+.bg-attachment {
+    background-attachment : fixed;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--textColor);
+    font-variation-settings: "wdth" 100;
+    margin: 0;
+}

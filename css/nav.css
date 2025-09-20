@@ -1,0 +1,7 @@
+.nav a {
+    color: var(--navColor);
+}
+
+.app-nav {
+    background-color: var(--bgColor);
+}
