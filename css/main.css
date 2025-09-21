@@ -6,24 +6,10 @@
 @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css');
 
 @import url('common.css');
-/* :root {
-        --linkColor : rgba(9, 89, 9, .7);
-        --navColor : hsl(0, 0%, 90%);
-        --textColor : hsl(0, 0%, 25%);
-        --muteColor : hsl(0, 0%, 95%);
-        --bgColor: hsl(0, 0%, 22%);
-        --accentColor : hsl(300, 50%, 50%);
-} */
 
 @import url('nav.css');
 
-/* .nav a {
-    color: var(--navColor);
-}
-
-.app-nav {
-    background-color: var(--bgColor);
-} */
+@import url('card.css');
 
 * {
     margin: 0%;
