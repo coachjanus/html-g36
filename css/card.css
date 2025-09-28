@@ -24,6 +24,9 @@
     z-index: 10;
 }
 
+.card .icons a {
+    text-decoration: none;
+}
 .card-figure .icons a {
     display: block;
     width: 2.5rem;
@@ -56,4 +59,15 @@
     text-align: center;
     z-index: 2;
     transform: rotate(45deg);
+}
+
+.card-body {
+    /* display: flex; */
+    /* justify-content: space-between; */
+    /* align-items: center; */
+
+}
+
+.card-price::before {
+    content: "$";
 }
