@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+    .parent {
+        display: grid;
+        /* grid-template-columns: 50% 50%; */
+        /* grid-template-columns: 25% 75%; */
+        /* grid-template-columns: 25%  50% 25%; */
+        /* grid-template-columns: 250px  50% 250px; */
+        /* grid-template-columns: 25rem  50% 250px; */
+        /* grid-template-columns: 1fr 3fr; */
+        /* grid-template-columns: 1fr 1fr 2fr; */
+        /* grid-template-columns: 300px 1fr 2fr; */
+        /* grid-template-columns: 1fr 1fr 1fr; */
+        /* grid-template-columns: repeat(2, 1fr) 12rem; */
+        /* grid-template-columns: repeat(3, 1fr); */
+
+        /* gap: 1rem 2rem; */
+        /* grid-template-rows: 5rem 1fr 2fr 3fr; */
+        
+
+        
+        /* Using only two CSS properties, we can center a child within a container, both horizontally and vertically: */
+        /* justify-content: start; */
+        /* place-content: center; */
+        /* justify-items: stretch; */
+        
+    }
+
+    .child {
+
+        color: white;
+        background-color: red;
+        padding: 3rem;
+        border: 2px yellow double;
+        text-align: center;
+        font-size: xx-large;
+        /* grid-row: 2 / 4;
+        grid-column: 1 / 4;
+
+        grid-column: 1 / -1;
+        grid-row: 2; */
+    }
+
+    .parent {
+        /* display: grid; */
+        /* grid-template-columns: 2fr 5fr;
+        grid-template-rows: 50px 1fr;*/
+        grid-template-columns: 5fr 2fr;
+        grid-template-rows: 1fr;
+        /* 
+        #####__________________
+        #####!!!!!!!!!!!!!!!!!!
+        #####!!!!!!!!!!!!!!!!!!
+        #####!!!!!!!!!!!!!!!!!!
+        */
+        /* grid-template-areas:
+            'sidebar header'
+            'sidebar main'; 
+    } */
+    grid-template-areas:
+            'h s'
+            'm s'; 
+    }
+
+
+    .child {
+        /* grid-area: sidebar; */
+        /* grid-area: header; */
+        /* grid-area: main; */
+    }
+    .sidebar{
+        /* grid-area: sidebar; */
+        grid-area: s;
+        background-color: blue;
+    }
+    .header {
+        /* grid-area: header;  */
+        grid-area: h; 
+        background-color: cyan;
+    }
+    .main{
+        /* grid-area: main; */
+        grid-area: m;
+    }
+    </style>
+
+</head>
+<body>
+    <h1>Grid layout</h1>
+
+    <div class="parent">
+        <div class="child sidebar">1</div>
+        <div class="child header">2</div>
+        <div class="child main">3</div>
+        
+        <!-- <div class="child">4</div>
+        <div class="child">3</div>
+        <div class="child">4</div>
+        <div class="child">3</div>
+        <div class="child">4</div>
+        <div class="child">3</div>
+        <div class="child">4</div>
+        <div class="child">3</div>
+        <div class="child">4</div> -->
+    </div>
+
+</body>
+</html>

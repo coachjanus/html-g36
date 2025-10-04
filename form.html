@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Forms</h1>
+    <!-- action - url service -->
+    <form action="" method="get">
+        <fieldset>
+            <legend>Tell us about yourself </legend>
+            <div>
+                <label for="first-name">Your first name:</label>
+            <input type="text" placeholder="Enter Your first name here" id="first-name" name="first-name" required>
+            </div>
+            
+            <label for="last-name">Your last name:</label>
+            <input type="text" placeholder="Enter Your last name here" id="last-name" name="last-name" required>
+            <label for="mail">Your email:</label>
+            <input type="email" placeholder="Enter Your email here" id="mail" name="email" required>
+            <label for="msg">Your message:</label>
+            <textarea name="message" id="msg" cols="30" placeholder="Enter Your message here" required></textarea>
+
+            <label for="pass">Your password:</label>
+            <input type="password" placeholder="Enter Your password here" id="pass" name="password" required>
+
+            <input type = "checkbox" name = "maths" value = "on"> Maths
+            <input type = "radio" name = "subject" value = "maths"> Maths
+<input type = "radio" name = "subject" value = "physics"> Physics
+
+<input type="search" id="search" name="search" />
+
+<input type="number" name="change" id="pennies" min="0" max="10" step="0.01" />
+<select name = "dropdown">
+<option value = "Maths" selected>Maths</option>
+<option value = "Physics">Physics</option>
+</select>
+            <input type="submit" value="Send form">
+        </fieldset>
+    </form>
+
+    <!-- http://127.0.0.1:5500/form.html?first-name=teswt&last-name=test&email=tomcat%40my.cat&message=test 
+     
+    https://www.google.com/search?q=css+grid&oq=css&gs_lcrp=EgZjaHJvbWUqBwgCEAAYgAQyCQgAEEUYORiABDIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQABiABDIHCAkQABiABNIBCTk1NTFqMGoxNagCCLACAQ&client=ubuntu-chr&sourceid=chrome&ie=UTF-8
+    -->
+</body>
+</html>
