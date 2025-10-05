@@ -9,14 +9,24 @@
 
 .input-group {
     display: flex;
+    /*  width: 100%; */
     flex-wrap: wrap;
+    /* justify-content: space-around; */
 }
 
 .input-group div {
-    flex: 1;
-    overflow-x: hidden;
+    flex: 1 0 auto;
+    justify-self:stretch;
+    /* width: 80%; */
+    /* overflow-x: hidden; */
 }
-
+@media (width < 60em) {
+    .input-group div {
+        display: block;
+        width: 100%;
+        overflow-x: hidden;
+    }
+}
 .contact-container {
     display: grid;
     /* border: 1px red solid; */
@@ -36,26 +46,23 @@
 }
 
 .contact-aside {
-    /* border: 1px solid blue; */
+    border: 1px solid blue;
     grid-column: 3 / 4;
 }
 
-@media (max-width: 786px) {
+@media (width <= 80em) {
     .contact-header {
         grid-column: 1 / 4;
         grid-row: 1;
-
     }
     
-    .contact-main {
-        
+    .contact-main {  
         grid-column: 1 / 4;
         grid-row: 2;
 
     }
 
     .contact-aside {
-        
         grid-column: 1 / 4;
         grid-row: 3;
     }

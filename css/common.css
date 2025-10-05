@@ -5,12 +5,19 @@
         --muteColor : hsl(0, 0%, 95%);
         --bgColor: hsl(0, 0%, 22%);
         --accentColor : hsl(300, 50%, 50%);
+        /* font-size: 1.2rem; */
+        line-height: 1.5;
+        /* font-size: 2.5vw; */
+        font-size: calc(0.75rem + .5vw);
+
 }
 
 h1, h2, h3 {
-    font-family: 'Arial', sans-serif;
+    /* font-family: 'Arial', sans-serif; */
 }
-
+h1 {
+    font-size: clamp(1rem, 0.75rem + 1.5vw, 2rem);
+}
 .bg-cover {
     background-color : antiquewhite ;
     background-size : cover;
@@ -25,8 +32,7 @@ h1, h2, h3 {
 body {
     font-family: "Roboto", sans-serif;
     font-optical-sizing: auto;
-    font-size: 1.2rem;
-    line-height: 1.5;
+    
     font-weight: 400;
     font-style: normal;
     color: var(--textColor);
@@ -90,13 +96,23 @@ to(rgb(196, 26, 3))); background-clip: text; -webkit-background-clip: text; -web
     min-height: 100vh;
     display: flex;
 }
+
 .app-main {
     background-color: var(--muteColor);
     display: flex;
     flex-flow: column;
-    min-width: 0%;
     flex: 1 1 0%;
 }
+/* 
+@media (min-width:50em) {
+    .app-main {
+        display: flex;
+        min-width: 0%;
+        flex-flow: column;
+        flex: 1 1 0%;
+    }   
+} */
+
 
 .app-main-header {
     border-top: 1px solid var(--accentColor);
@@ -105,6 +121,7 @@ to(rgb(196, 26, 3))); background-clip: text; -webkit-background-clip: text; -web
     padding: 0 1.4rem;
     display: flex;
     align-items: center;
+    position: relative;
 }
 
 .app-main-header--logo {
@@ -118,6 +135,7 @@ to(rgb(196, 26, 3))); background-clip: text; -webkit-background-clip: text; -web
     white-space: nowrap;
     align-items: center;
     flex: 1;
+    margin-left: 1rem;
 }
 
 .app-main-header--logo-emphasis {
