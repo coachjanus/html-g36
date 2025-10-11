@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img {
+            display: block;
+
+        }
+
+        .img {
+            display: block;
+            /* transform: translateX(200px) scale(1) ; */
+            /* translate: 50% 50%; */
+            transition-duration: 3s;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.07);
+
+        }
+
+
+        .img:hover {
+            /* transform: scale(1.5) ; */
+            /* transform: translate(-50%, -50%); */
+            /* rotate: 4turn; */
+            scale: -1;
+            filter: grayscale(50%);
+
+
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 1; }
+            50% { 
+                opacity: 0.5; 
+                transform: scaleX(-1);
+            }
+            100% { opacity: 1; }
+        }
+
+        .img1 {
+            animation: fadeIn infinite 10s;
+        }
+
+        @keyframes rainbow {
+            0% { background-color: red; }
+            5% { background-color: orange; }
+            10% { background-color: yellow; }
+            15% { background-color: green; }
+            30% { background-color: blue; }
+            40% { background-color: indigo; }
+            50% { background-color: violet; }
+            60% { background-color: indigo; }
+            70% { background-color: blue; }
+            75% { background-color: green; }
+            80% { background-color: yellow; }
+            90% { background-color: orange; }
+            100% { background-color: red; }
+        }
+
+        .box{
+            padding: 5rem;
+            /* animation-name: rainbow;
+            animation-duration: 15s;
+            animation-timing-function: ease-in-out; */
+            animation: infinite 15s rainbow ease-in-out;
+            /* animation-delay: 1s; */
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+
+    </div>
+<div>
+<img src="images/product-5.jpg" alt="" class="img" srcset="">
+    
+</div>
+    <div>
+<img src="images/product-6.jpg" alt="" class="img1" srcset="">
+    
+</div>
+</body>
+</html>
